@@ -1,0 +1,14 @@
+﻿{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "types": ["playwright"],
+    "outDir": "dist"
+  },
+  "include": ["tests", "utils", "data"],
+  "exclude": ["node_modules", "dist"]
+}
