@@ -9,6 +9,6 @@
     "types": ["playwright"],
     "outDir": "dist"
   },
-  "include": ["tests", "utils", "data"],
+  "include": ["test", "utils", "data"],
   "exclude": ["node_modules", "dist"]
 }
